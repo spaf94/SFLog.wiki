@@ -45,3 +45,24 @@ To write a debug message use one of the following lines of code:
 `Log.Debug(this, "MethodName", "This is a debug message");`
 
 `Log.Debug(typeof(ClassName), "MethodName", "This is a debug message");`
+
+## Write Info Message
+To write a info message use one of the following lines of code:
+
+`Log.Info(this, "MethodName", "This is a info message");`
+
+`Log.Info(typeof(ClassName), "MethodName", "This is a info message");`
+
+## Write Warn Message
+To write a warn message use one of the following lines of code:
+
+`Log.Warn(this, "MethodName", "This is a warn message");`
+
+`Log.Warn(typeof(ClassName), "MethodName", "This is a warn message");`
+
+## Write Error Message
+To write a error message use one of the following lines of code:
+
+`Log.Error(this, "MethodName", new Exception("This is a error message"));`
+
+`Log.Error(typeof(ClassName), "MethodName", new Exception("This is a error message"));`
